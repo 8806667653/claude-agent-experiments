@@ -1,0 +1,21 @@
+{
+  "name": "claude-agent-experiments",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "basic": "node basic-chat.js",
+    "tools": "node tool-use-agent.js",
+    "chat": "node conversation-agent.js",
+    "review": "node code-review-agent.js",
+    "analyze": "node repo-analyzer-agent.js",
+    "setup": "cp env.example .env && echo '✅ Created .env file. Please add your ANTHROPIC_API_KEY'"
+  },
+  "keywords": ["claude", "ai", "agent", "anthropic"],
+  "author": "",
+  "license": "ISC",
+  "description": "Experiments with Claude AI agents using Anthropic SDK",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.65.0",
+    "dotenv": "^17.2.3"
+  }
+}
